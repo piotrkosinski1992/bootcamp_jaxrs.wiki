@@ -1,0 +1,1 @@
+Testy znajdują się pod ścieżką src/test/java. Wykorzystują testowe zamówienia z src/test/resources. Emma wkazuje na pokrycie kody powyżej 90% także myślę, że wynik jest przyzwooity
