@@ -1,1 +1,3 @@
-Testy znajdują się pod ścieżką src/test/java. Wykorzystują testowe zamówienia z src/test/resources. Emma wkazuje na pokrycie kody powyżej 90% także myślę, że wynik jest przyzwooity
+Testy znajdują się pod ścieżką src/test/java. Wykorzystują testowe zamówienia z src/test/resources. Emma wkazuje na pokrycie kody powyżej 90% także myślę, że wynik jest przyzwoity.
+
+Na jeden test trzeba zwrócić szczególną uwagę a mianowicie na: OrderResourceIT. Jest to test sprawdzający odbiór http requestów i do jego uruchomienia trzeba uruchomić aplikację na tomcacie. Podczas budowania mavenowego test nie będzie przeprowadzany poniewać nie ma w końcówce nazwy klasy słowa *Test.java
